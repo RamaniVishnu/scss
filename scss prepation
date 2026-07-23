@@ -1,4 +1,13 @@
 link ->        https://sass-lang.com/guide/
+functions
+@function double($value) {
+  @return $value * 2;
+}
+
+
+.box {
+  width: double(50px);
+}
 
 VariablesVariables permalink
 Think of variables as a way to store information that you want to reuse throughout your stylesheet. 
